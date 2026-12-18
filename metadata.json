@@ -1,0 +1,6 @@
+{
+  "name": "CodeAlpha Java Tasks Workbench",
+  "description": "Compiled and tested Java 17 solutions for Student Grade Tracker, Stock Trading Platform, AI Chatbot, and Hotel Reservation System with a live execution runner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
